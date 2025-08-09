@@ -1,39 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+
+body {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  font-family: "Inter", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
 .calculator {
-    width: 300px;
-    margin: 50px auto;
-    padding: 20px;
-    border-radius: 10px;
-    background-color: #f2f2f2;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 320px;
+  padding: 40px;
+  border-radius: 15px;
+  background-color: #1e272e;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
 }
 
 #display {
-    width: 100%;
-    height: 40px;
-    margin-bottom: 10px;
-    padding: 5px;
-    font-size: 20px;
-    text-align: right;
-    border: 1px solid #ddd;
-    border-radius: 5px;
+  width: 100%;
+  height: 60px;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 28px;
+  text-align: right;
+  border: none;
+  border-radius: 10px;
+  background-color: #2f3640;
+  color: #fff;
+  outline: none;
 }
 
 .buttons {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 5px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
 }
 
 button {
-    padding: 15px;
-    font-size: 18px;
-    border: none;
-    border-radius: 5px;
-    background-color: #fff;
-    cursor: pointer;
-    transition: background-color 0.3s;
+  padding: 18px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-weight: 600;
+}
+
+button.num {
+  background-color: #353b48;
+  color: #f5f6fa;
+}
+
+button.op {
+  background-color: #40739e;
+  color: #fff;
+}
+
+button.clear {
+  background-color: #e84118;
+  color: #fff;
+}
+
+button.equals {
+  background-color: #44bd32;
+  color: #fff;
+  grid-column: span 1;
 }
 
 button:hover {
-    background-color: #e0e0e0;
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+button:active {
+  transform: translateY(1px);
 }
